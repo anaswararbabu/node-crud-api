@@ -1,4 +1,3 @@
-<img width="1919" height="1079" alt="Screenshot 2026-01-15 230650" src="https://github.com/user-attachments/assets/40fc54da-bb1e-4201-b0a3-a779b1b9825d" />
 Simple User CRUD API(Node.js)
 
 #Live Demo
@@ -55,8 +54,7 @@ Live Example : curl -X POST https://node-crud-api-kije.onrender.com/users ^
 DELETE
 Http : DELETE/users/:id
 Live : curl -X DELETE https://node-crud-api-kije<img width="1919" height="1079" alt="Screenshot 2026-01-15 230534" src="https://github.com/user-attachments/assets/920d09e3-1193-49b5-9684-3a5011300f3c" />
-<img width="1919" height="1023" alt="Screenshot 2026-01-03 210114" src="https://github.com/user-attachments/assets/35ad048e-ac67-4852-aa9c-5f04e5b9a3e4" />
-.onrender.com/users/1705400000000
+<img width="1919" height="1079" alt="Screenshot 2026-01-15 230650" src="https://github.com/user-attachments/assets/40fc54da-bb1e-4201-b0a3-a779b1b9825d" />
 
 #Data Storage
 User data is stored in users.json
